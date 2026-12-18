@@ -1,0 +1,16 @@
+{
+  "workflow": "Illustrative dispatch assistant",
+  "release": "dispatch-v1",
+  "owner": "Operations lead",
+  "stop": "Any route that breaks a confirmed delivery window",
+  "fallback": "Stop showing suggestions and return pending jobs to manual dispatch.",
+  "checks": {
+    "scope": "sample/scope",
+    "access": "sample/access",
+    "evaluation": "sample/replay",
+    "shadow": "sample/shadow",
+    "recovery": "sample/drill",
+    "handover": "sample/shift",
+    "approval": null
+  }
+}
